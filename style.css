@@ -762,3 +762,139 @@ button {
     text-align: center;
   }
 }
+
+
+/* Task Item */
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.task-item:hover {
+  border-color: #d8d0ff;
+  transform: translateY(-1px);
+}
+
+.task-content {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+}
+
+.task-checkbox {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+.task-title {
+  overflow-wrap: anywhere;
+  color: var(--text-primary);
+  font-size: 13px;
+  transition: color 0.2s;
+}
+
+.task-title.completed {
+  color: #a5a5b2;
+  text-decoration: line-through;
+}
+
+.delete-btn {
+  flex-shrink: 0;
+  padding: 7px 10px;
+  border: none;
+  border-radius: 7px;
+  background: #fff0f0;
+  color: #e05252;
+  font-size: 11px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.delete-btn:hover {
+  background: #ffe0e0;
+}
+
+.empty-state[hidden] {
+  display: none;
+}
+
+
+/* Empty state visibility */
+
+.empty-state[hidden] {
+  display: none;
+}
+
+/* Task item */
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  transition: 0.2s ease;
+}
+
+.task-item:hover {
+  border-color: #d8d0ff;
+  transform: translateY(-1px);
+}
+
+.task-content {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+}
+
+.task-checkbox {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+.task-title {
+  overflow-wrap: anywhere;
+  color: var(--text-primary);
+  font-size: 13px;
+}
+
+.task-title.completed {
+  color: #a5a5b2;
+  text-decoration: line-through;
+}
+
+.delete-btn {
+  flex-shrink: 0;
+  padding: 7px 10px;
+  border: none;
+  border-radius: 7px;
+  background: #fff0f0;
+  color: #e05252;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.delete-btn:hover {
+  background: #ffe0e0;
+}
